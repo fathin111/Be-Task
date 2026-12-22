@@ -1,0 +1,6 @@
+{
+  "name": "Be-Task — MPI 3B",
+  "description": "Aplikasi pengelolaan, pengumpulan, dan rekap tugas kelas MPI 3B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
